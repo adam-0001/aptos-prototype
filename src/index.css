@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Selection styling */
+::selection {
+  background-color: rgba(20, 184, 166, 0.15);
+  color: inherit;
+}
+
+/* Liquid glass utilities */
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(32px) saturate(200%);
+    -webkit-backdrop-filter: blur(32px) saturate(200%);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+  }
+
+  .glass-subtle {
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(16px) saturate(150%);
+    -webkit-backdrop-filter: blur(16px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+
+  .glass-dark {
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .mesh-gradient {
+    background:
+      radial-gradient(at 20% 30%, hsla(166, 72%, 59%, 0.25) 0px, transparent 50%),
+      radial-gradient(at 80% 20%, hsla(192, 95%, 68%, 0.18) 0px, transparent 50%),
+      radial-gradient(at 50% 90%, hsla(270, 64%, 67%, 0.12) 0px, transparent 50%),
+      radial-gradient(at 10% 80%, hsla(213, 79%, 62%, 0.15) 0px, transparent 50%),
+      radial-gradient(at 90% 70%, hsla(152, 68%, 56%, 0.12) 0px, transparent 50%);
+  }
+
+  .mesh-gradient-vibrant {
+    background:
+      radial-gradient(at 25% 25%, hsla(166, 82%, 55%, 0.35) 0px, transparent 50%),
+      radial-gradient(at 85% 15%, hsla(200, 95%, 65%, 0.25) 0px, transparent 50%),
+      radial-gradient(at 55% 85%, hsla(275, 70%, 65%, 0.2) 0px, transparent 50%),
+      radial-gradient(at 5% 70%, hsla(220, 85%, 60%, 0.2) 0px, transparent 50%),
+      radial-gradient(at 95% 60%, hsla(155, 75%, 55%, 0.18) 0px, transparent 50%),
+      radial-gradient(at 40% 40%, hsla(180, 60%, 70%, 0.12) 0px, transparent 50%);
+  }
+
+  .mesh-gradient-dashboard {
+    background:
+      radial-gradient(at 15% 10%, hsla(166, 60%, 65%, 0.08) 0px, transparent 40%),
+      radial-gradient(at 85% 80%, hsla(220, 70%, 65%, 0.06) 0px, transparent 40%),
+      radial-gradient(at 50% 50%, hsla(270, 50%, 70%, 0.04) 0px, transparent 40%);
+  }
+
+  .page-bg {
+    background: linear-gradient(135deg, #f8fafc 0%, #f0fdfa 20%, #f8fafc 45%, #eff6ff 70%, #f8fafc 100%);
+  }
+
+  .page-bg-warm {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdf4 30%, #fefce8 60%, #f8fafc 100%);
+  }
+
+  .auth-bg {
+    background: linear-gradient(135deg, #f0fdfa 0%, #f8fafc 30%, #eff6ff 60%, #faf5ff 100%);
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+  }
+}
